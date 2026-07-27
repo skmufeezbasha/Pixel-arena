@@ -98,4 +98,4 @@ PixelArena/
 
 ## 👨‍💻 Developed By
 
-Shaik Mufeez Basha
+Sk Mufeez Basha
