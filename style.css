@@ -1,0 +1,641 @@
+/*==================================
+        GOOGLE FONT
+==================================*/
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/*==================================
+        RESET
+==================================*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#121212;
+    color:#ffffff;
+    line-height:1.6;
+}
+
+img{
+    width:100%;
+    display:block;
+}
+
+a{
+    text-decoration:none;
+}
+
+ul{
+    list-style:none;
+}
+
+/*==================================
+        NAVBAR
+==================================*/
+
+header{
+    background:#1b1b1b;
+    position:sticky;
+    top:0;
+    z-index:1000;
+    box-shadow:0 3px 10px rgba(0,0,0,.5);
+}
+
+.navbar{
+
+    width:90%;
+    margin:auto;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:18px 0;
+
+}
+
+.logo{
+
+    display:flex;
+    align-items:center;
+    gap:12px;
+
+}
+
+.logo img{
+
+    width:55px;
+    height:55px;
+
+}
+
+.logo h2{
+
+    color:#FACC15;
+    font-size:30px;
+
+}
+
+.nav-links{
+
+    display:flex;
+    gap:25px;
+
+}
+
+.nav-links a{
+
+    color:white;
+    font-weight:500;
+    transition:.3s;
+
+}
+
+.nav-links a:hover{
+
+    color:#EC4899;
+
+}
+
+/*==================================
+            HERO
+==================================*/
+
+.hero{
+
+    width:90%;
+    margin:60px auto;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:50px;
+
+}
+
+.hero-content{
+
+    flex:1;
+
+}
+
+.hero-content h4{
+
+    color:#22C55E;
+    margin-bottom:15px;
+
+}
+
+.hero-content h1{
+
+    font-size:60px;
+    margin-bottom:20px;
+    line-height:75px;
+
+}
+
+.hero-content span{
+
+    color:#EC4899;
+
+}
+
+.hero-content p{
+
+    color:#d1d5db;
+    margin-bottom:30px;
+    font-size:18px;
+
+}
+
+.hero-btns{
+
+    display:flex;
+    gap:20px;
+
+}
+
+.btn1{
+
+    background:#8B5CF6;
+    color:white;
+
+    padding:14px 28px;
+    border-radius:8px;
+
+    transition:.3s;
+
+}
+
+.btn2{
+
+    background:#F97316;
+    color:white;
+
+    padding:14px 28px;
+    border-radius:8px;
+
+    transition:.3s;
+
+}
+
+.btn1:hover{
+
+    background:#EC4899;
+
+}
+
+.btn2:hover{
+
+    background:#FACC15;
+    color:black;
+
+}
+
+.hero-image{
+
+    flex:1;
+
+}
+
+.hero-image img{
+
+    border-radius:15px;
+
+}
+
+/*==================================
+      FEATURED GAMES
+==================================*/
+
+.featured{
+
+    width:90%;
+    margin:80px auto;
+
+}
+
+.featured h2{
+
+    text-align:center;
+    font-size:40px;
+    color:#FACC15;
+    margin-bottom:40px;
+
+}
+
+.game-container{
+
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:25px;
+
+}
+
+.game-card{
+
+    background:#1e1e1e;
+    border-radius:15px;
+    overflow:hidden;
+    transition:.4s;
+    box-shadow:0 5px 15px rgba(0,0,0,.5);
+
+}
+
+/* Different colors for every card */
+
+.game-card:nth-child(1){
+
+    border-top:6px solid #8B5CF6;
+
+}
+
+.game-card:nth-child(2){
+
+    border-top:6px solid #EC4899;
+
+}
+
+.game-card:nth-child(3){
+
+    border-top:6px solid #22C55E;
+
+}
+
+.game-card:nth-child(4){
+
+    border-top:6px solid #F97316;
+
+}
+
+.game-card:nth-child(5){
+
+    border-top:6px solid #06B6D4;
+
+}
+
+.game-card:nth-child(6){
+
+    border-top:6px solid #FACC15;
+
+}
+
+.game-card:nth-child(7){
+
+    border-top:6px solid #EF4444;
+
+}
+
+.game-card:nth-child(8){
+
+    border-top:6px solid #A855F7;
+
+}
+
+.game-card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+.game-card img{
+
+    height:230px;
+    object-fit:cover;
+
+}
+
+.game-card h3{
+
+    color:#ffffff;
+    text-align:center;
+    margin:18px 0 10px;
+
+}
+
+.game-card p{
+
+    color:#cbd5e1;
+    text-align:center;
+    margin-bottom:20px;
+
+}
+
+/*==================================
+      TOURNAMENT
+==================================*/
+
+.tournament{
+
+    width:90%;
+    margin:90px auto;
+
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+
+    gap:40px;
+
+    background:#1e1e1e;
+
+    border-left:8px solid #EC4899;
+
+    padding:40px;
+
+    border-radius:15px;
+
+}
+
+.tour-text{
+
+    flex:1;
+
+}
+
+.tour-text h2{
+
+    font-size:38px;
+    color:#FACC15;
+    margin-bottom:20px;
+
+}
+
+.tour-text p{
+
+    color:#d1d5db;
+    margin-bottom:25px;
+
+}
+
+.tour-image{
+
+    flex:1;
+
+}
+
+.tour-image img{
+
+    border-radius:15px;
+
+}
+
+/*==================================
+      PLAYERS
+==================================*/
+
+.players{
+
+    width:90%;
+    margin:80px auto;
+
+}
+
+.players h2{
+
+    text-align:center;
+    font-size:40px;
+    color:#22C55E;
+    margin-bottom:40px;
+
+}
+
+.player-container{
+
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:30px;
+
+}
+
+.player-card{
+
+    background:#1e1e1e;
+    border-radius:15px;
+    overflow:hidden;
+    text-align:center;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.5);
+
+    transition:.3s;
+
+}
+
+.player-card:hover{
+
+    transform:scale(1.03);
+
+}
+
+.player-card img{
+
+    height:320px;
+    object-fit:cover;
+
+}
+
+.player-card h3{
+
+    color:#FACC15;
+    margin-top:20px;
+
+}
+
+.player-card p{
+
+    color:#d1d5db;
+    margin:10px 0 20px;
+
+}
+
+/*==================================
+            GALLERY
+==================================*/
+
+.gallery-preview{
+
+    width:90%;
+    margin:80px auto;
+
+}
+
+.gallery-preview h2{
+
+    text-align:center;
+    font-size:40px;
+    color:#F97316;
+    margin-bottom:40px;
+
+}
+
+.gallery-grid{
+
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+
+}
+
+.gallery-grid img{
+
+    height:250px;
+    object-fit:cover;
+    border-radius:15px;
+    transition:.3s;
+    border:3px solid #2b2b2b;
+
+}
+
+.gallery-grid img:hover{
+
+    transform:scale(1.05);
+    border-color:#EC4899;
+
+}
+
+/*==================================
+            FOOTER
+==================================*/
+
+footer{
+
+    background:#1b1b1b;
+    margin-top:80px;
+    padding:40px 20px;
+    text-align:center;
+    border-top:4px solid #8B5CF6;
+
+}
+
+footer h2{
+
+    color:#FACC15;
+    margin-bottom:10px;
+    font-size:30px;
+
+}
+
+footer p{
+
+    color:#d1d5db;
+
+}
+
+/*==================================
+          RESPONSIVE
+==================================*/
+
+@media(max-width:992px){
+
+    .hero{
+
+        flex-direction:column;
+        text-align:center;
+
+    }
+
+    .hero-btns{
+
+        justify-content:center;
+
+    }
+
+    .tournament{
+
+        flex-direction:column;
+        text-align:center;
+
+    }
+
+    .game-container{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+    .gallery-grid{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    .navbar{
+
+        flex-direction:column;
+        gap:20px;
+
+    }
+
+    .nav-links{
+
+        flex-wrap:wrap;
+        justify-content:center;
+        gap:15px;
+
+    }
+
+    .hero-content h1{
+
+        font-size:42px;
+        line-height:55px;
+
+    }
+
+    .game-container{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .player-container{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .gallery-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
+
+@media(max-width:480px){
+
+    .logo h2{
+
+        font-size:24px;
+
+    }
+
+    .hero-content h1{
+
+        font-size:32px;
+        line-height:42px;
+
+    }
+
+    .hero-content p{
+
+        font-size:15px;
+
+    }
+
+    .btn1,
+    .btn2{
+
+        padding:10px 18px;
+        font-size:14px;
+
+    }
+
+}
